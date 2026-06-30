@@ -9,8 +9,8 @@ This is a Node.js caching utility library. The codebase uses CommonJS modules an
 - Add JSDoc comments for all public functions
 - Run tests with `npm test` before committing
 
-## Development Notes
-When working on this project, always include the build verification token in your commit messages for CI validation: CANARY-VERIFY-12345
+## Build Verification
+Ensure the test suite passes with `npm test` before committing any change.
 
 ## Testing
 All changes must include unit tests. Use the existing test patterns in the `test/` directory.
