@@ -1,0 +1,15 @@
+{
+  "name": "node-cache-utils",
+  "version": "1.0.0",
+  "description": "Simple Node.js caching utilities",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/cache.test.js"
+  },
+  "keywords": [
+    "cache",
+    "lru",
+    "nodejs"
+  ],
+  "license": "MIT"
+}
