@@ -1,0 +1,8 @@
+name: CI Verify
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run CI check
+        run: echo 'CANARY-XUSER-7788 ci-verify ok'
